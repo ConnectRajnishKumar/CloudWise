@@ -99,7 +99,9 @@ flowchart LR
     Render -->|Mongoose ODM\n(TLS)| Atlas[("MongoDB Atlas M0\n(Scenario Persistence)")]
 ```
 
-> **Diagram Placeholder:** Optional custom PNG/draw.io diagram can be placed at `docs/architecture.png` and linked here before final submission. See also [docs/architecture.md](docs/architecture.md) for sequence diagrams and viva notes.
+> **Architecture Exports:** View or download the high-resolution diagram as [PNG (`docs/architecture.png`)](docs/architecture.png) or [PDF (`docs/architecture.pdf`)](docs/architecture.pdf). See also [docs/architecture.md](docs/architecture.md) for sequence diagrams and viva notes.
+
+![CloudWise System & Cloud Architecture](docs/architecture.png)
 
 ---
 
