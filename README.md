@@ -83,8 +83,8 @@ CloudWise uses a decoupled, stateless three-tier architecture:
 
 ```mermaid
 flowchart LR
-    User["User Browser"] -->|HTTPS| Vercel["Vercel Free Plan\n(React + Vite + Recharts SPA)"]
-    Vercel -->|REST API JSON\n(Axios + CORS)| Render["Render Free Plan\n(Node.js + Express API)"]
+    User["User Browser"] -->|"HTTPS"| Vercel["Vercel Free Plan\n(React + Vite + Recharts SPA)"]
+    Vercel -->|"REST API JSON — Axios + CORS"| Render["Render Free Plan\n(Node.js + Express API)"]
     subgraph Backend["CloudWise Backend Services"]
         direction TB
         Config["cloudConfig.js\n(Single Source of Truth)"]
@@ -96,7 +96,7 @@ flowchart LR
     Render --> Rec
     Render --> Cost
     Render --> Sim
-    Render -->|Mongoose ODM\n(TLS)| Atlas[("MongoDB Atlas M0\n(Scenario Persistence)")]
+    Render -->|"Mongoose ODM — TLS"| Atlas[("MongoDB Atlas M0\n(Scenario Persistence)")]
 ```
 
 > **Architecture Exports:** View or download the high-resolution diagram as [PNG (`docs/architecture.png`)](docs/architecture.png) or [PDF (`docs/architecture.pdf`)](docs/architecture.pdf). See also [docs/architecture.md](docs/architecture.md) for sequence diagrams and viva notes.
