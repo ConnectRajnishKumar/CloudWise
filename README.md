@@ -313,7 +313,7 @@ How CloudWise handles **800 simultaneous users** cleanly:
 - **Frontend Live URL (Vercel):** https://cloud-wise-gamma.vercel.app
 - **Backend Live URL (Render):** https://cloudwise-backend-fq2b.onrender.com
 - **Health Check URL:** https://cloudwise-backend-fq2b.onrender.com/health
-- **Demo Video (if applicable):** `[ADD_DEMO_LINK]`
+- **Demo Video (Google Drive):** https://drive.google.com/file/d/1IcgHirDET720qybNmGn6Qlow8TjJ-jBh/view?usp=drivesdk
 
 ---
 

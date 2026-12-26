@@ -51,7 +51,7 @@ export default function DashboardPage() {
         actions={
           <Link
             to="/workload"
-            className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-medium text-white shadow-sm transition hover:bg-blue-700"
+            className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-medium text-white shadow-sm transition hover:bg-blue-700"
           >
             <PlusCircle className="h-4 w-4" />
             Analyze Workload
