@@ -31,8 +31,8 @@ CloudWise allows users to:
 | Course | Fundamental Cloud Computing (`25VA302`) |
 | Institution | ABES Engineering College |
 | Problem Statement | Problem 2 |
-| Student Name | `[ADD_YOUR_NAME]` |
-| Roll Number | Set via `ROLL_NO` env var (never hardcoded) |
+| Student Name | Rajnish Kumar |
+| Roll Number | `2500320100893` (read from `ROLL_NO` env var) |
 
 ---
 
@@ -307,10 +307,10 @@ How CloudWise handles **800 simultaneous users** cleanly:
 
 ## 18. Repository & Live Demo Links
 
-- **GitHub Repository:** `[ADD_GITHUB_REPO_URL]`
-- **Frontend Live URL (Vercel):** `[ADD_VERCEL_URL]`
-- **Backend Live URL (Render):** `[ADD_RENDER_URL]`
-- **Health Check URL:** `[ADD_RENDER_URL]/health`
+- **GitHub Repository:** https://github.com/ConnectRajnishKumar/CloudWise
+- **Frontend Live URL (Vercel):** https://cloud-wise-gamma.vercel.app
+- **Backend Live URL (Render):** https://cloudwise-backend-fq2b.onrender.com
+- **Health Check URL:** https://cloudwise-backend-fq2b.onrender.com/health
 - **Demo Video (if applicable):** `[ADD_DEMO_LINK]`
 
 ---

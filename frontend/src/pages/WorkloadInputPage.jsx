@@ -230,7 +230,7 @@ export default function WorkloadInputPage() {
               setErrors({});
               setSubmitError(null);
             }}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-700 transition hover:bg-slate-50"
+            className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-700 transition hover:bg-slate-50"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             Reset Form
